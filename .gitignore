@@ -1,0 +1,5 @@
+/node_modules
+/dist
+/es
+.idea
+.DS_Store
